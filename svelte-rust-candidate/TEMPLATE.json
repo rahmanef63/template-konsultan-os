@@ -1,0 +1,13 @@
+{
+  "repo": "rahmanef63/template-konsultan-os",
+  "slug": "konsultan-os",
+  "foreignSlug": "personal-brand-os",
+  "title": "Konsultan OS",
+  "baseMainSha": "fb4fbbadbc700e8cf1256e37319dc81cb3d751fc",
+  "candidateSourceCommit": "8c2741f",
+  "branch": "staging",
+  "additivePath": "svelte-rust-candidate",
+  "licenseAdded": false,
+  "priorCandidate": "e1cd7904e065b7ede482496c54190187f73da7f7",
+  "repositoryId": 1256522074
+}

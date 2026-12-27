@@ -1,0 +1,51 @@
+{
+  "slug": "konsultan-os",
+  "title": "Konsultan OS",
+  "sourceRepo": "https://github.com/rahmanef63/template-konsultan-os",
+  "sourceCommit": "fb4fbbadbc700e8cf1256e37319dc81cb3d751fc",
+  "proposedTargetBranch": "staging",
+  "starterLineage": {
+    "repo": "https://github.com/rahmanef63/template-svelte-rust-starter",
+    "commit": "8ca1be2550b7b9fbfb7f972d8bcaa5c8794cd70d"
+  },
+  "portalListed": true,
+  "legacyLiveDemoSeparate": "https://konsultan-os.vercel.app",
+  "runtimeRequirements": {
+    "rustBackend": "brand-pilot",
+    "systemLibs": [
+      "libwebp7"
+    ],
+    "node": ">=26.0.0",
+    "bun": "1.5.0",
+    "singleTemplateEnv": "PILOT_TEMPLATE=konsultan-os"
+  },
+  "schemaTables": {
+    "v1Count": 11,
+    "uncoveredCount": 7,
+    "v2TotalCount": 18,
+    "v1Tables": [
+      "konsultanClients",
+      "konsultanProposals",
+      "konsultanContracts",
+      "konsultanProjects",
+      "konsultanInvoices",
+      "konsultanDocuments",
+      "konsultanCalendarEvents",
+      "konsultanKbArticles",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "uncoveredTables": [
+      "konsultanServices",
+      "konsultanTeam",
+      "konsultanFaqs",
+      "subscribers",
+      "konsultanContactSubmissions",
+      "comment_threads",
+      "notion_docs"
+    ]
+  },
+  "paymentFeature": false,
+  "releaseState": "local-staging-prep-only"
+}
